@@ -1,0 +1,15 @@
+## General
+* copy - Defines general functions for making copies of objects.
+* math - Defines common mathematical constants and functions.
+* os - Provides support for interactions with the operating system.
+* random - Provides random number generation.
+* re - Provides support for processing regular expressions.
+* sys - Provides additional level of interaction with the Python interpreter.
+* time - Provides support for measuring time, or delaying a program.
+* [timeit](https://docs.python.org/2/library/timeit.html) - Measure execution time of small code snippets
+
+## Data Structure
+* array - Provides compact array storage for primitive types.
+* collections - Defines additional data structures and abstract base classes
+involving collections of objects.
+* heapq - Provides heap-based priority queue functions
