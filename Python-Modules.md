@@ -7,6 +7,8 @@
 * sys - Provides additional level of interaction with the Python interpreter.
 * time - Provides support for measuring time, or delaying a program.
 * [timeit](https://docs.python.org/2/library/timeit.html) - Measure execution time of small code snippets
+* json
+* datetime
 
 ## Data Structure
 * array - Provides compact array storage for primitive types.
