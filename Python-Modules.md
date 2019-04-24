@@ -9,6 +9,8 @@
 * [timeit](https://docs.python.org/2/library/timeit.html) - Measure execution time of small code snippets
 * json
 * datetime
+* thrift
+* [jira](https://jira.readthedocs.io/en/master/) - Python library to work with JIRA APIs
 
 ## Data Structure
 * array - Provides compact array storage for primitive types.
