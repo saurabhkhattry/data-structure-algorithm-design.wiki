@@ -14,6 +14,6 @@
 
 ## Data Structure
 * array - Provides compact array storage for primitive types.
-* collections - Defines additional data structures and abstract base classes
+* [collections](https://docs.python.org/3/library/collections.html) - Defines additional data structures and abstract base classes
 involving collections of objects.
 * heapq - Provides heap-based priority queue functions
