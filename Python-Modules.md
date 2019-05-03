@@ -17,3 +17,6 @@
 * [collections](https://docs.python.org/3/library/collections.html) - Defines additional data structures and abstract base classes
 involving collections of objects.
 * heapq - Provides heap-based priority queue functions
+
+## Parallel processing
+* [multiprocessing](https://docs.python.org/3/library/multiprocessing.html#module-multiprocessing) - multiprocessing is a package that supports spawning processes using an API similar to the threading module.
