@@ -11,6 +11,7 @@
 * datetime
 * thrift
 * [jira](https://jira.readthedocs.io/en/master/) - Python library to work with JIRA APIs
+* [pickle](https://docs.python.org/3/library/pickle.html) - Python object serialization
 
 ## Data Structure
 * array - Provides compact array storage for primitive types.
