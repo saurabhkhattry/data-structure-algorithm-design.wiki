@@ -23,3 +23,6 @@ involving collections of objects.
 
 ## Parallel processing
 * [multiprocessing](https://docs.python.org/3/library/multiprocessing.html#module-multiprocessing) - multiprocessing is a package that supports spawning processes using an API similar to the threading module.
+
+## Web Development
+* [Django](https://www.djangoproject.com/) - Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.
