@@ -26,3 +26,14 @@ involving collections of objects.
 
 ## Web Development
 * [Django](https://www.djangoproject.com/) - Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.
+
+## Machine Learning
+* Sklearn
+* Numpy
+* Pandas
+* Scipy
+
+## Visualization
+* MatplotLib
+* Seaborn
+* Bokeh
