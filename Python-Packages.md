@@ -26,6 +26,7 @@ involving collections of objects.
 
 ## Web Development
 * [Django](https://www.djangoproject.com/) - Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.
+* Flask
 
 ## Machine Learning
 * Sklearn
@@ -37,3 +38,6 @@ involving collections of objects.
 * MatplotLib
 * Seaborn
 * Bokeh
+
+## Databases
+* [MySQL](https://www.tutorialspoint.com/python/python_database_access.htm)
