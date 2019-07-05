@@ -14,6 +14,7 @@
 * [pickle](https://docs.python.org/3/library/pickle.html) - Python object serialization
 * requests
 * boto3
+* Numba
 
 ## Data Structure
 * array - Provides compact array storage for primitive types.
